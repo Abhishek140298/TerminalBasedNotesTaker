@@ -101,5 +101,6 @@ def main():
         else:
             print("⚠ Invalid choice! Please enter 1-4.")
 
+#Every Python file (module) has a special built-in variable called __name__.
 if __name__ == "__main__":
     main()
